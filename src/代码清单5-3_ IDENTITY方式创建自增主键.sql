@@ -1,0 +1,4 @@
+CREATE TABLE products_identity (
+    product_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name VARCHAR(100)
+);

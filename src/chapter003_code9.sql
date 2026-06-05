@@ -1,0 +1,1 @@
+   ALTER SYSTEM SET work_mem = '16MB';  -- 会话级修改 vs 全局修改

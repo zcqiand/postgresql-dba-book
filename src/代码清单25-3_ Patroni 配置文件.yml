@@ -1,0 +1,127 @@
+# 注意：Patroni配置修改需要通过patronictl edit-config，不要直接修改YAML文件
+# 文件路径：/etc/patroni/patroni.yml
+
+# 全局命名空间（所有节点相同）
+scope: techtrade-db
+
+# DCS（分布式配置存储）配置
+dcs:
+  driver: 'etcd'
+  # etcd 连接地址（推荐使用代理或负载均衡）
+  hosts: '192.168.1.101:2379,192.168.1.102:2379,192.168.1.103:2379'
+  # 投票任期超时（秒）
+  ttl: 30
+  # 循环等待间隔（秒）- Master 检查间隔
+  loop_wait: 10
+  # 重试超时（秒）- 连接 DCS 失败重试
+  retry_timeout: 10
+  # 最大 failover 延迟（字节）- 允许的最大复制延迟
+  maximum_lag_on_failover: 1048576
+
+# PostgreSQL 18.4 相关配置
+postgresql:
+  # PostgreSQL 数据目录
+  data_dir: '/var/lib/postgresql/18.4/data'
+
+  # PostgreSQL_bin 路径（18.4 版本）
+  bin_dir: '/usr/lib/postgresql/18.4/bin'
+
+  # 连接参数
+  authentication:
+    # Superuser 连接信息（用于 Patroni 内部管理）
+    superuser:
+      username: 'postgres'
+      password: 'your_secure_password_here'
+    # Replication 连接信息（用于流复制）
+    replication:
+      username: 'replication_user'
+      password: 'your_replication_password_here'
+    # 普通用户连接信息
+    rewire:
+      username: 'pg_rw_user'
+      password: 'your_rw_password_here'
+
+  # PostgreSQL 参数配置
+  parameters:
+    # 监听地址
+    listen_addresses: '0.0.0.0'
+    # 端口（保持默认 5432）
+    port: 5432
+    # 最大连接数
+    max_connections: 200
+    # 共享缓冲区大小（建议为系统内存的 1/4）
+    shared_buffers: '2GB'
+    # 工作内存
+    work_mem: '64MB'
+    # 守护进程数量
+    max_worker_processes: 8
+    # 流复制超时
+    wal_sender_timeout: '60s'
+    # WAL 接收超时
+    wal_receiver_timeout: '60s'
+    # 归档模式
+    archive_mode: 'on'
+    # 归档命令（示例：本地归档到 /archive）
+    archive_command: 'test ! -f /archive/%f && cp %p /archive/%f'
+    # 归档目标目录
+    archive_directory: '/archive'
+    # 复制槽（启用以支持物理流复制）
+    max_replication_slots: 10
+    # WAL 级别（流复制需要 hot_standby）
+    wal_level: 'replica'
+    # 热备模式（启用只读查询）
+    hot_standby: 'on'
+    # 热备期间的最大复制延迟
+    max_standby_streaming_delay: '30s'
+
+# 引导（bootstrap）配置 - 初始化集群时自动创建的用户和数据库
+bootstrap:
+  # 初始化时执行的 SQL
+  init_sql:
+    - |
+      -- 创建应用数据库
+      CREATE DATABASE techtrade;
+      -- 创建应用用户并授权
+      GRANT ALL PRIVILEGES ON DATABASE techtrade TO pg_rw_user;
+
+  # 复制槽配置
+  replication_slots:
+    # 启用复制槽（用于物理流复制）
+    postgres:
+      type: 'physical'
+
+  # 引导后执行的操作（可选）
+  post_bootstrap: |
+    -- 设置默认连接数（可选）
+    ALTER DATABASE postgres SET statement_timeout = 0;
+
+# REST API 配置（用于 Patroni 监控和交互）
+restapi:
+  # API 监听地址和端口
+  listen: '0.0.0.0:8008'
+  # 客户端连接地址（Prometheus 等监控工具访问地址）
+  connect_address: '192.168.1.11:8008'
+
+# Watchdog（看门狗）配置 - 防止脑裂
+watchdog:
+  # 启用看门狗（需要内核支持）
+  mode: 'automatic'
+  # 看门狗超时时间（秒）- 必须小于 ttl
+  ttl: 30
+
+# 日志配置
+log:
+  # 日志级别：DEBUG, INFO, WARNING, ERROR
+  level: 'INFO'
+  # 日志格式
+  format: '%(asctime)s %(levelname)s: %(message)s'
+  # 日志文件路径
+  file: '/var/log/patroni/patroni.log'
+
+# 标签（可选 - 用于分组或标记节点）
+tags:
+  # 节点优先级（数值越高越优先被选为 leader）
+  nofailover: false
+  # 是否复制
+  replicatefrom: ''
+<!-- src:kp-025-03 -->

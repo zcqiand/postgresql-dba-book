@@ -1,0 +1,43 @@
+[databases]
+# 语法：databasename = host=数据库IP port=端口 dbname=库名
+techtarde_prod = host=127.0.0.1 port=5432 dbname=techtarde
+
+# 认证文件
+auth_file = /etc/pgbouncer/userlist.txt
+
+# 管理接口
+admin_users = postgres
+stats_users = prometheus
+
+[pgbouncer]
+# 监听地址和端口
+listen_addr = *
+listen_port = 6432
+
+# 连接池模式：session/transaction/statement
+pool_mode = transaction
+
+# 最大客户端连接数
+max_client_conn = 2000
+
+# 每个数据库的最大服务器端连接数
+default_pool_size = 20
+
+# 空闲超时（秒）
+idle_timeout = 300
+
+# 服务器端连接超时
+server_connect_timeout = 30
+
+# 服务器端空闲超时
+server_idle_timeout = 600
+
+# 登录过期时间
+server_login_retry = 15
+
+# 服务器端连接存活时间
+server_lifetime = 3600
+
+# 保留备用连接数
+reserve_pool_size = 5
+reserve_pool_timeout = 3

@@ -1,0 +1,20 @@
+[databases]
+# 主库（写操作）
+postgres_main = host=pg-master port=5432 dbname=techtrade
+# 备库（读操作）
+postgres_replica = host=pg-replica1 port=5432 dbname=techtrade
+
+[pgbouncer]
+listen_addr = 127.0.0.1
+listen_port = 6432
+admin_users = pgbouncer_admin
+auth_type = md5
+auth_file = /etc/pgbouncer/userlist.txt
+
+# 连接池模式：transaction — 注意：不支持 prepared statement 和 SET 命令
+pool_mode = transaction
+max_client_conn = 1000
+default_pool_size = 50
+
+# 注意：读写分离后，备库复制延迟可能导致读到过期数据，业务需要容错设计
+idle_timeout = 600

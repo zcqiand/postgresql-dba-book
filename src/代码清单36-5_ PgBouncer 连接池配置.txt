@@ -1,0 +1,19 @@
+# /etc/pgbouncer/pgbouncer.ini
+
+[databases]
+; 主库连接池（写操作）
+primary = host=192.168.1.101 port=5432 dbname=techtrade
+; 从库连接池（读操作）
+replica = host=192.168.1.102 port=5432 dbname=techtrade
+
+[pgbouncer]
+listen_addr = 0.0.0.0
+listen_port = 6432
+auth_type = scram-sha-256
+auth_file = /etc/pgbouncer/userlist.txt
+pool_mode = transaction
+max_client_conn = 1000
+default_pool_size = 50
+
+# userlist.txt 内容格式：
+# "app_user" "<你的密码>"

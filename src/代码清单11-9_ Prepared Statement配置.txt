@@ -1,0 +1,3 @@
+[pgbouncer]
+# 在事务开始前执行此查询，清除会话状态
+server_reset_query = DISCARD ALL

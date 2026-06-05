@@ -1,0 +1,5 @@
+-- MySQL语法
+SELECT * FROM orders ORDER BY id LIMIT 10 OFFSET 20;
+
+-- PostgreSQL语法（相同）
+SELECT * FROM orders ORDER BY id LIMIT 10 OFFSET 20;

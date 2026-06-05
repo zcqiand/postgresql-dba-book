@@ -1,0 +1,1 @@
+sudo vim /etc/postgresql/18/main/postgresql.conf

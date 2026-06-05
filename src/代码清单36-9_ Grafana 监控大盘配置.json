@@ -1,0 +1,38 @@
+{
+  "dashboard": {
+    "title": "TechTrade 数据库监控大盘",
+    "panels": [
+      {
+        "title": "QPS 监控（主库 vs 从库）",
+        "targets": [
+          {
+            "expr": "rate(pg_stat_database_xact_commit{instance=~\"primary.*\"}[5m])",
+            "legendFormat": "主库提交"
+          },
+          {
+            "expr": "rate(pg_stat_database_xact_commit{instance=~\"replica.*\"}[5m])",
+            "legendFormat": "从库提交"
+          }
+        ]
+      },
+      {
+        "title": "复制延迟（秒）",
+        "targets": [
+          {
+            "expr": "pg_replication_lag",
+            "legendFormat": "复制延迟"
+          }
+        ]
+      },
+      {
+        "title": "连接池使用率",
+        "targets": [
+          {
+            "expr": "pgbouncer_pool_cl_active / pgbouncer_pool_size",
+            "legendFormat": "活跃连接占比"
+          }
+        ]
+      }
+    ]
+  }
+}

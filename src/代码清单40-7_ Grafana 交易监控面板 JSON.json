@@ -1,0 +1,54 @@
+// 40.3-f: Grafana 交易监控面板 JSON（节选）
+{
+  "dashboard": {
+    "title": "金融交易系统监控看板",
+    "uid": "trade-monitor-fintech",
+    "panels": [
+      {
+        "title": "每秒交易数 (TPS)",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "rate(postgresql_transactions_total[1m])",
+            "legendFormat": "TPS"
+          }
+        ],
+        "grid": {"left": 10, "right": 10}
+      },
+      {
+        "title": "平均交易延迟 (ms)",
+        "type": "gauge",
+        "targets": [
+          {
+            "expr": "histogram_quantile(0.95, rate(postgresql_transaction_duration_seconds_bucket[5m])) * 1000",
+            "legendFormat": "P95"
+          }
+        ],
+        "fieldConfig": {
+          "defaults": {
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {"value": 0, "color": "green"},
+                {"value": 100, "color": "yellow"},
+                {"value": 200, "color": "red"}
+              ]
+            },
+            "unit": "ms"
+          }
+        }
+      },
+      {
+        "title": "失败交易告警",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "trade_alerts_total{alert_type='FAILED_TRADE_PATTERN'}",
+            "legendFormat": "失败交易模式告警"
+          }
+        ],
+        "colorMode": "background"
+      }
+    ]
+  }
+}
