@@ -1,56 +1,123 @@
-# PostgreSQL DBA 实战 代码清单
+# **PostgreSQL DBA 实战** - 代码清单
 
-本书配套代码，534个代码块，覆盖PostgreSQL 18.4。
+> **本书配套代码示例库** — 从章节中提取的完整可运行代码
 
-## 目录结构
+## 关于本书
 
+PostgreSQL 已成为企业级数据库的首选方案。然而，大多数书籍偏重理论，对生产环境的实战指导不足。本书致力于填补这一空白——基于 PostgreSQL 18.x，提供从核心概念到生产级实战的全链路覆盖。
+
+本书的写作目标是让读者不仅"会用"PostgreSQL，更能理解"什么时候用""为什么这样用"，并在阅读完成后具备交付生产级数据库架构的能力。
+
+## 本书特点
+
+**第一，应用目标驱动。** 每一章开头都明确说明「学完这章你能交付什么」，并且这些目标都是真实的可交付成果。
+
+**第二，两个完整生产级项目。** TechTrade 电商系统和技术 TechFin 金融系统两个企业级案例贯穿始终。
+
+**第三，生产级架构实战。** 从 Patroni 高可用到两地三中心容灾，覆盖真实企业场景。
+
+## 谁应该读这本书
+
+如果你是一名有一年及以上数据库相关经验的开发者，熟悉 SQL 和数据库基础，希望将 PostgreSQL 能力融入日常工作，这本书适合你。你可能是：
+
+- 在互联网公司工作的 DBA 或后端工程师
+- 独立开发者或小团队成员，需要一个人完成从需求到部署的全流程
+- 对 PostgreSQL 18.x 新特性感兴趣的技术爱好者
+
+## 代码清单说明
+
+本目录包含从书籍章节中提取的 527 个代码示例文件，涵盖 42 个章节的核心知识点。
+
+### 📊 代码统计
+
+- **总文件数**: 527 个
+- **涉及章节**: 第 1-42 章
+
+### 📋 按编程语言分类
+
+| 语言       | 文件数 | 扩展名          |
+| ---------- | ------ | --------------- |
+| SQL        | 264    | `.sql`          |
+| Bash       | 224    | `.sh`           |
+| Text       | 19     | `.txt`          |
+| YAML       | 6      | `.yml`          |
+| Python     | 5      | `.py`           |
+| JSON       | 5      | `.json`         |
+| Markdown   | 4      | `.md`           |
+
+## 如何使用代码
+
+### 环境准备
+
+- **PostgreSQL**: 18.4+
+- **Patroni**: 4.x+
+- **PgBouncer**: 1.23+
+- **Python**: 3.10+
+
+### 文件命名规范
+
+```text
+chapter{章节号:02d}_code{序号}.{扩展名}
+代码清单{章节号}-{序号}_{描述}.{扩展名}
 ```
-src/
-├── bash/           # Shell脚本（部署、运维）
-├── sql/            # SQL脚本（DDL/DML/查询）
-├── python/         # Python脚本（自动化、Patroni配置）
-├── yaml/           # 配置文件（Patroni、监控）
-├── ini/            # 配置文件（PostgreSQL参数）
-├── json/           # JSON配置示例
-└── haproxy/        # HAProxy配置
+
+示例：
+
+- `chapter005_code10.sql` - 第5章的SQL示例
+- `代码清单 41-9：PostgreSQL 生产环境健康检查脚本.sh` - 第41章的Shell脚本
+
+### 运行示例
+
+**SQL 代码**:
+
+```bash
+psql -U postgres -d techtrade -f src/chapter005_code10.sql
 ```
 
-## 代码统计
+**Shell 脚本**:
 
-| 语言 | 数量 |
+```bash
+chmod +x src/chapter039_code14.sh
+./src/chapter039_code14.sh
+```
+
+### 代码说明
+
+每个代码文件开头都包含来源注释：
+
+```sql
+-- 从第 5 章提取
+-- 来源：PostgreSQL DBA 实战
+```
+
+## 主要脚本说明
+
+| 脚本 | 说明 |
 |------|------|
-| SQL | 264 |
-| Bash | 231 |
-| YAML | 6 |
-| INI | 5 |
-| Python | 5 |
-| JSON | 5 |
-| Text | 11 |
-| 其他 | 7 |
+| `bash/deploy_patroni.sh` | Patroni 集群自动化部署脚本 |
+| `bash/setup_monitoring.sh` | 监控体系部署脚本 |
+| `python/patroni_config.py` | Patroni 配置生成工具 |
+| `sql/techtrade_schema.sql` | TechTrade 电商数据库 Schema |
 
 ## 章节覆盖
 
 | 章节 | 内容 |
 |------|------|
-| 001-010 | PostgreSQL基础与环境搭建 |
+| 001-010 | PostgreSQL 基础与环境搭建 |
 | 011-020 | 核心运维（连接池、WAL、备份、高可用） |
 | 021-030 | 进阶运维（性能优化、读写分离、逻辑复制） |
 | 031-036 | 电商实战（监控、故障诊断、商品库、订单系统） |
 | 037-042 | 金融实战（容灾架构、Patroni、异地同步、完本） |
 
-## 使用说明
+## ⚠️ 注意事项
 
-代码按章节组织，每个代码清单可通过章节号在对应.md文件中找到完整上下文。
+1. **代码版本**: 代码基于 PostgreSQL 18.4+ / Patroni 4.x / Python 3.10+
+2. **依赖安装**: 运行前请确保已安装对应语言的开发环境
+3. **安全审查**: 生产环境使用前请审查代码，特别是涉及认证和权限的部分
+4. **环境差异**: 部分代码可能需要根据实际环境调整
 
-**主要脚本**：
-- `bash/deploy_patroni.sh` - Patroni集群部署
-- `bash/setup_monitoring.sh` - 监控体系部署
-- `python/patroni_config.py` - Patroni配置生成
-- `sql/techtrade_schema.sql` - TechTrade数据库Schema
+---
 
-## 版本要求
-
-- PostgreSQL: 18.4+
-- Patroni: 4.x+
-- PgBouncer: 1.23+
-- Python: 3.10+
+**最后更新**: 2026年6月5日
+**书籍版本**: 1.0
+**代码来源**: [../chapters](../chapters/)
