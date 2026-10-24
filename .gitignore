@@ -1,0 +1,13 @@
+# Python（清单内示例）
+__pycache__/
+*.pyc
+.venv/
+
+# 数据库与运行产物
+*.sql.out
+*.dump
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3842 @@
+[
+  {
+    "title": "代码清单1-1: apt 安装 PostgreSQL 18",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 119,
+    "extracted_file": "src\\代码清单1-1_ apt 安装 PostgreSQL 18.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-2: 启动并设置开机自启",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单1-2_ 启动并设置开机自启.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-3: psql 连接与版本验证",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单1-3_ psql 连接与版本验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-4: 创建techtrade库与基础表",
+    "lang": "sql",
+    "chapter_file": "chapter-001.md",
+    "line": 185,
+    "extracted_file": "src\\代码清单1-4_ 创建techtrade库与基础表.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单1-5: 插入商品与用户测试数据",
+    "lang": "sql",
+    "chapter_file": "chapter-001.md",
+    "line": 225,
+    "extracted_file": "src\\代码清单1-5_ 插入商品与用户测试数据.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单1-6: 商品查询与分类统计",
+    "lang": "sql",
+    "chapter_file": "chapter-001.md",
+    "line": 249,
+    "extracted_file": "src\\代码清单1-6_ 商品查询与分类统计.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单2-1: Ubuntu 24.04 上 apt 安装 PostgreSQL 18",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单2-1_ Ubuntu 24.04 上 apt 安装 PostgreSQL 18.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-2: apt 安装完整终端输出（截图占位）",
+    "lang": "text",
+    "chapter_file": "chapter-002.md",
+    "line": 123,
+    "extracted_file": "src\\代码清单2-2_ apt 安装完整终端输出（截图占位）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: CentOS Stream 9 上 yum 安装 PostgreSQL 18",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单2-3_ CentOS Stream 9 上 yum 安装 PostgreSQL 18.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-4: Docker 启动 PostgreSQL 18 并持久化数据",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 167,
+    "extracted_file": "src\\代码清单2-4_ Docker 启动 PostgreSQL 18 并持久化数据.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-5: 源码编译安装 PostgreSQL 18（简化版）",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单2-5_ 源码编译安装 PostgreSQL 18（简化版）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-6: 使用 initdb 初始化数据目录",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 232,
+    "extracted_file": "src\\代码清单2-6_ 使用 initdb 初始化数据目录.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-7: psql 客户端连接验证",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单2-7_ psql 客户端连接验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-8: 完整安装验证脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 337,
+    "extracted_file": "src\\代码清单2-8_ 完整安装验证脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-1: ps命令查看PostgreSQL进程",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 35,
+    "extracted_file": "src\\代码清单3-1_ ps命令查看PostgreSQL进程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-2: pg_stat_activity查看backend进程",
+    "lang": "sql",
+    "chapter_file": "chapter-003.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单3-2_ pg_stat_activity查看backend进程.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单3-3: SHOW命令查看shared_buffers",
+    "lang": "sql",
+    "chapter_file": "chapter-003.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单3-3_ SHOW命令查看shared_buffers.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单3-4: work_mem配置示例",
+    "lang": "sql",
+    "chapter_file": "chapter-003.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单3-4_ work_mem配置示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单3-5: 启动psql连接",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 271,
+    "extracted_file": "src\\代码清单3-5_ 启动psql连接.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-6: 查看postgres进程树",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 281,
+    "extracted_file": "src\\代码清单3-6_ 查看postgres进程树.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-7: pg_stat_activity验证",
+    "lang": "sql",
+    "chapter_file": "chapter-003.md",
+    "line": 308,
+    "extracted_file": "src\\代码清单3-7_ pg_stat_activity验证.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单3-8: 查询内存参数配置",
+    "lang": "sql",
+    "chapter_file": "chapter-003.md",
+    "line": 323,
+    "extracted_file": "src\\代码清单3-8_ 查询内存参数配置.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: PostgreSQL多Schema示例",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 50,
+    "extracted_file": "src\\代码清单4-1_ PostgreSQL多Schema示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-2: 查看当前数据库的所有Schema",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单4-2_ 查看当前数据库的所有Schema.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-3: dblink 跨数据库访问",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单4-3_ dblink 跨数据库访问.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-4: 创建数据库",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单4-4_ 创建数据库.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-5: 基于模板创建数据库",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单4-5_ 基于模板创建数据库.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-6: 创建模式",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 130,
+    "extracted_file": "src\\代码清单4-6_ 创建模式.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-7: search_path配置",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单4-7_ search_path配置.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-8: search_path 同名表解析顺序",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 167,
+    "extracted_file": "src\\代码清单4-8_ search_path 同名表解析顺序.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-9: 模式级权限授予与撤销",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单4-9_ 模式级权限授予与撤销.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-10: 表空间创建与使用",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单4-10_ 表空间创建与使用.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-11: 删除模式与数据库",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 226,
+    "extracted_file": "src\\代码清单4-11_ 删除模式与数据库.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-12: 连接后对象访问方式差异",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单4-12_ 连接后对象访问方式差异.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-13: 跨库与跨模式引用对比",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单4-13_ 跨库与跨模式引用对比.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-14: TechTrade数据库DDL",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 300,
+    "extracted_file": "src\\代码清单4-14_ TechTrade数据库DDL.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单4-15: 创建TechTrade数据库并执行DDL",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 417,
+    "extracted_file": "src\\代码清单4-15_ 创建TechTrade数据库并执行DDL.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-16: 验证表结构和数据",
+    "lang": "sql",
+    "chapter_file": "chapter-004.md",
+    "line": 437,
+    "extracted_file": "src\\代码清单4-16_ 验证表结构和数据.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-1: CREATE TABLE完整示例",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 22,
+    "extracted_file": "src\\代码清单5-1_ CREATE TABLE完整示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-2: SERIAL方式创建自增主键",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单5-2_ SERIAL方式创建自增主键.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-3: IDENTITY方式创建自增主键",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单5-3_ IDENTITY方式创建自增主键.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-4: INSERT RETURNING获取自增ID",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 104,
+    "extracted_file": "src\\代码清单5-4_ INSERT RETURNING获取自增ID.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-5: UPDATE RETURNING获取更新后的值",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单5-5_ UPDATE RETURNING获取更新后的值.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-6: DELETE RETURNING返回被删数据",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 134,
+    "extracted_file": "src\\代码清单5-6_ DELETE RETURNING返回被删数据.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-7: 批量INSERT多行并返回ID",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单5-7_ 批量INSERT多行并返回ID.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-8: 窗口函数基本语法结构",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单5-8_ 窗口函数基本语法结构.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-9: 窗口函数排名示例",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单5-9_ 窗口函数排名示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-10: LEAD与LAG跨行对比",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 194,
+    "extracted_file": "src\\代码清单5-10_ LEAD与LAG跨行对比.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-11: CTE查询商品分类统计",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单5-11_ CTE查询商品分类统计.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-12: 递归CTE查询分类层级",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 237,
+    "extracted_file": "src\\代码清单5-12_ 递归CTE查询分类层级.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-13: FIRST_VALUE与LAST_VALUE",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 260,
+    "extracted_file": "src\\代码清单5-13_ FIRST_VALUE与LAST_VALUE.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-14: 累计销售额",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 279,
+    "extracted_file": "src\\代码清单5-14_ 累计销售额.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-15: IDENTITY ALWAYS与BY DEFAULT",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 324,
+    "extracted_file": "src\\代码清单5-15_ IDENTITY ALWAYS与BY DEFAULT.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-16: UUID主键创建示例",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 338,
+    "extracted_file": "src\\代码清单5-16_ UUID主键创建示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-17: TechTrade商品表完整DDL",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 372,
+    "extracted_file": "src\\代码清单5-17_ TechTrade商品表完整DDL.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-18: 批量插入商品并返回ID",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 403,
+    "extracted_file": "src\\代码清单5-18_ 批量插入商品并返回ID.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-19: 窗口函数查询每个分类下价格最高的商品",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 417,
+    "extracted_file": "src\\代码清单5-19_ 窗口函数查询每个分类下价格最高的商品.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-20: UPDATE RETURNING获取更新后的值",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 446,
+    "extracted_file": "src\\代码清单5-20_ UPDATE RETURNING获取更新后的值.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单5-21: 删除过期商品并返回信息",
+    "lang": "sql",
+    "chapter_file": "chapter-005.md",
+    "line": 460,
+    "extracted_file": "src\\代码清单5-21_ 删除过期商品并返回信息.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-1: JSONB插入与查询示例",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 34,
+    "extracted_file": "src\\代码清单6-1_ JSONB插入与查询示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-2: JSONB包含判断",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 68,
+    "extracted_file": "src\\代码清单6-2_ JSONB包含判断.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-3: GIN索引创建示例",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单6-3_ GIN索引创建示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-4: 数组类型基础",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单6-4_ 数组类型基础.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-5: 数组操作符示例",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单6-5_ 数组操作符示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-6: 范围类型基础",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单6-6_ 范围类型基础.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-7: 数值范围类型",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单6-7_ 数值范围类型.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-8: 日期范围类型",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单6-8_ 日期范围类型.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-9: JSONB存储用户行为标签",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单6-9_ JSONB存储用户行为标签.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-10: JSONB存储商品规格参数",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 277,
+    "extracted_file": "src\\代码清单6-10_ JSONB存储商品规格参数.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-11: 固定列加JSONB混合设计",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 345,
+    "extracted_file": "src\\代码清单6-11_ 固定列加JSONB混合设计.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-12: TechTrade商品JSONB属性设计",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 375,
+    "extracted_file": "src\\代码清单6-12_ TechTrade商品JSONB属性设计.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-13: 不同类目商品的JSONB属性写入",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 395,
+    "extracted_file": "src\\代码清单6-13_ 不同类目商品的JSONB属性写入.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-14: JSONB属性查询",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 433,
+    "extracted_file": "src\\代码清单6-14_ JSONB属性查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单6-15: 验证JSONB索引被正确使用",
+    "lang": "sql",
+    "chapter_file": "chapter-006.md",
+    "line": 452,
+    "extracted_file": "src\\代码清单6-15_ 验证JSONB索引被正确使用.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-1: CREATE ROLE创建角色示例",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 24,
+    "extracted_file": "src\\代码清单7-1_ CREATE ROLE创建角色示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-2: 角色继承示例",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单7-2_ 角色继承示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-3: GRANT/REVOKE权限授予示例",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 76,
+    "extracted_file": "src\\代码清单7-3_ GRANT_REVOKE权限授予示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-4: ALTER DEFAULT PRIVILEGES默认权限示例",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 98,
+    "extracted_file": "src\\代码清单7-4_ ALTER DEFAULT PRIVILEGES默认权限示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-5: RLS行级安全策略配置示例",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单7-5_ RLS行级安全策略配置示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-6: pg_hba.conf 认证配置示例",
+    "lang": "bash",
+    "chapter_file": "chapter-007.md",
+    "line": 142,
+    "extracted_file": "src\\代码清单7-6_ pg_hba.conf 认证配置示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单7-7: MySQL用户映射错误示范",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 180,
+    "extracted_file": "src\\代码清单7-7_ MySQL用户映射错误示范.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-8: 角色继承简化权限管理",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 192,
+    "extracted_file": "src\\代码清单7-8_ 角色继承简化权限管理.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-9: MySQL到PG权限模型迁移示例",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单7-9_ MySQL到PG权限模型迁移示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-10: TechTrade多角色权限体系DDL",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单7-10_ TechTrade多角色权限体系DDL.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-11: TechTrade RLS策略实现",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 281,
+    "extracted_file": "src\\代码清单7-11_ TechTrade RLS策略实现.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单7-12: 验证多角色权限体系",
+    "lang": "sql",
+    "chapter_file": "chapter-007.md",
+    "line": 310,
+    "extracted_file": "src\\代码清单7-12_ 验证多角色权限体系.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单8-1: psql连接数据库与查看连接信息",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 22,
+    "extracted_file": "src\\代码清单8-1_ psql连接数据库与查看连接信息.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-2: psql元命令查看数据库对象",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单8-2_ psql元命令查看数据库对象.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-3: psql连接字符串的多种格式",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单8-3_ psql连接字符串的多种格式.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-4: psql执行外部SQL脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单8-4_ psql执行外部SQL脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-5: psql输出格式化控制",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 123,
+    "extracted_file": "src\\代码清单8-5_ psql输出格式化控制.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-6: psql变量替换与条件分支",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 142,
+    "extracted_file": "src\\代码清单8-6_ psql变量替换与条件分支.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-7: TechTrade日常运维脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 249,
+    "extracted_file": "src\\代码清单8-7_ TechTrade日常运维脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-1: MySQL到PG自增列的转换示例",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单9-1_ MySQL到PG自增列的转换示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-2: 使用SERIAL类型",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 65,
+    "extracted_file": "src\\代码清单9-2_ 使用SERIAL类型.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-3: 使用IDENTITY类型",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 77,
+    "extracted_file": "src\\代码清单9-3_ 使用IDENTITY类型.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-4: 标识符引号的转换",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 97,
+    "extracted_file": "src\\代码清单9-4_ 标识符引号的转换.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-5: CONCAT函数转换",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单9-5_ CONCAT函数转换.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-6: GROUP BY行为对比",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单9-6_ GROUP BY行为对比.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-7: 分页语法对比",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单9-7_ 分页语法对比.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-8: 字符串比较规则",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单9-8_ 字符串比较规则.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-9: 字符集转换",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 176,
+    "extracted_file": "src\\代码清单9-9_ 字符集转换.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-10: pgLoader安装",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单9-10_ pgLoader安装.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-11: pgLoader配置文件（pgloader.conf）",
+    "lang": "lisp",
+    "chapter_file": "chapter-009.md",
+    "line": 216,
+    "extracted_file": "src\\代码清单9-11_ pgLoader配置文件（pgloader.conf）.lisp",
+    "source": null
+  },
+  {
+    "title": "代码清单9-12: 执行pgLoader迁移",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 238,
+    "extracted_file": "src\\代码清单9-12_ 执行pgLoader迁移.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-13: 迁移后验证脚本",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单9-13_ 迁移后验证脚本.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-14: ora2pg安装与使用",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 338,
+    "extracted_file": "src\\代码清单9-14_ ora2pg安装与使用.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-15: AWS DMS工作流程",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 353,
+    "extracted_file": "src\\代码清单9-15_ AWS DMS工作流程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-16: 创建MySQL模拟数据",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 371,
+    "extracted_file": "src\\代码清单9-16_ 创建MySQL模拟数据.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单9-17: techtrade迁移配置",
+    "lang": "lisp",
+    "chapter_file": "chapter-009.md",
+    "line": 430,
+    "extracted_file": "src\\代码清单9-17_ techtrade迁移配置.lisp",
+    "source": null
+  },
+  {
+    "title": "代码清单9-18: 创建目标数据库",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 452,
+    "extracted_file": "src\\代码清单9-18_ 创建目标数据库.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-19: 执行迁移",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 458,
+    "extracted_file": "src\\代码清单9-19_ 执行迁移.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-20: 迁移验证查询",
+    "lang": "sql",
+    "chapter_file": "chapter-009.md",
+    "line": 464,
+    "extracted_file": "src\\代码清单9-20_ 迁移验证查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-1: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单10-1_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-2: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单10-2_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-3: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 77,
+    "extracted_file": "src\\代码清单10-3_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-4: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单10-4_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-5: BASH代码",
+    "lang": "bash",
+    "chapter_file": "chapter-010.md",
+    "line": 152,
+    "extracted_file": "src\\代码清单10-5_ BASH代码.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单10-6: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单10-6_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-7: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单10-7_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-8: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 217,
+    "extracted_file": "src\\代码清单10-8_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-9: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 238,
+    "extracted_file": "src\\代码清单10-9_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-10: INI代码",
+    "lang": "ini",
+    "chapter_file": "chapter-010.md",
+    "line": 264,
+    "extracted_file": "src\\代码清单10-10_ INI代码.ini",
+    "source": null
+  },
+  {
+    "title": "代码清单10-11: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 315,
+    "extracted_file": "src\\代码清单10-11_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-12: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 335,
+    "extracted_file": "src\\代码清单10-12_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-13: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 348,
+    "extracted_file": "src\\代码清单10-13_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-14: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 368,
+    "extracted_file": "src\\代码清单10-14_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-15: BASH代码",
+    "lang": "bash",
+    "chapter_file": "chapter-010.md",
+    "line": 416,
+    "extracted_file": "src\\代码清单10-15_ BASH代码.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单10-16: BASH代码",
+    "lang": "bash",
+    "chapter_file": "chapter-010.md",
+    "line": 427,
+    "extracted_file": "src\\代码清单10-16_ BASH代码.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单10-17: BASH代码",
+    "lang": "bash",
+    "chapter_file": "chapter-010.md",
+    "line": 444,
+    "extracted_file": "src\\代码清单10-17_ BASH代码.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单10-18: SQL代码",
+    "lang": "sql",
+    "chapter_file": "chapter-010.md",
+    "line": 463,
+    "extracted_file": "src\\代码清单10-18_ SQL代码.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单10-19: BASH代码",
+    "lang": "bash",
+    "chapter_file": "chapter-010.md",
+    "line": 499,
+    "extracted_file": "src\\代码清单10-19_ BASH代码.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: PgBouncer安装（Ubuntu）",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 72,
+    "extracted_file": "src\\代码清单11-1_ PgBouncer安装（Ubuntu）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: PgBouncer安装（CentOS）",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单11-2_ PgBouncer安装（CentOS）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: PgBouncer生产配置",
+    "lang": "ini",
+    "chapter_file": "chapter-011.md",
+    "line": 97,
+    "extracted_file": "src\\代码清单11-3_ PgBouncer生产配置.ini",
+    "source": null
+  },
+  {
+    "title": "代码清单11-4: 用户认证配置",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单11-4_ 用户认证配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-5: 认证文件权限设置",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单11-5_ 认证文件权限设置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-6: systemd服务配置",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 170,
+    "extracted_file": "src\\代码清单11-6_ systemd服务配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-7: 管理控制台命令",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单11-7_ 管理控制台命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-8: 订单创建流程",
+    "lang": "python",
+    "chapter_file": "chapter-011.md",
+    "line": 293,
+    "extracted_file": "src\\代码清单11-8_ 订单创建流程.py",
+    "source": null
+  },
+  {
+    "title": "代码清单11-9: 商品列表查询",
+    "lang": "python",
+    "chapter_file": "chapter-011.md",
+    "line": 316,
+    "extracted_file": "src\\代码清单11-9_ 商品列表查询.py",
+    "source": null
+  },
+  {
+    "title": "代码清单11-10: Prepared Statement配置",
+    "lang": "ini",
+    "chapter_file": "chapter-011.md",
+    "line": 339,
+    "extracted_file": "src\\代码清单11-10_ Prepared Statement配置.ini",
+    "source": null
+  },
+  {
+    "title": "代码清单11-11: 安装",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 366,
+    "extracted_file": "src\\代码清单11-11_ 安装.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-12: 生产配置",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 373,
+    "extracted_file": "src\\代码清单11-12_ 生产配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-13: 用户认证",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 404,
+    "extracted_file": "src\\代码清单11-13_ 用户认证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-14: systemd服务",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 413,
+    "extracted_file": "src\\代码清单11-14_ systemd服务.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-15: 验证",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 439,
+    "extracted_file": "src\\代码清单11-15_ 验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-16: Django数据库配置",
+    "lang": "python",
+    "chapter_file": "chapter-011.md",
+    "line": 449,
+    "extracted_file": "src\\代码清单11-16_ Django数据库配置.py",
+    "source": null
+  },
+  {
+    "title": "代码清单11-17: 压测验证",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 464,
+    "extracted_file": "src\\代码清单11-17_ 压测验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-1: 编辑postgresql.conf",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单12-1_ 编辑postgresql.conf.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-2: WAL归档配置",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 233,
+    "extracted_file": "src\\代码清单12-2_ WAL归档配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-3: 创建归档目录",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 244,
+    "extracted_file": "src\\代码清单12-3_ 创建归档目录.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-4: 重载配置",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 252,
+    "extracted_file": "src\\代码清单12-4_ 重载配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-5: 验证归档状态",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 258,
+    "extracted_file": "src\\代码清单12-5_ 验证归档状态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-6: 强制切换WAL段",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 266,
+    "extracted_file": "src\\代码清单12-6_ 强制切换WAL段.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-7: 查看检查点统计",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 280,
+    "extracted_file": "src\\代码清单12-7_ 查看检查点统计.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-8: 手动触发检查点",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 290,
+    "extracted_file": "src\\代码清单12-8_ 手动触发检查点.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-9: 观察WAL段变化",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 296,
+    "extracted_file": "src\\代码清单12-9_ 观察WAL段变化.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-1：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单13-1：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-2：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 134,
+    "extracted_file": "src\\代码清单13-2：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-3：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单13-3：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-4：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 167,
+    "extracted_file": "src\\代码清单13-4：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-5：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单13-5：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-6：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单13-6：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-7：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 219,
+    "extracted_file": "src\\代码清单13-7：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-8：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单13-8：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-9：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 250,
+    "extracted_file": "src\\代码清单13-9：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-10：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 287,
+    "extracted_file": "src\\代码清单13-10：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-11：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 297,
+    "extracted_file": "src\\代码清单13-11：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-12：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 325,
+    "extracted_file": "src\\代码清单13-12：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-13：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 368,
+    "extracted_file": "src\\代码清单13-13：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-14：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 391,
+    "extracted_file": "src\\代码清单13-14：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-15：命令示例",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 407,
+    "extracted_file": "src\\代码清单13-15：命令示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-16：备份历史监控查询",
+    "lang": "sql",
+    "chapter_file": "chapter-013.md",
+    "line": 463,
+    "extracted_file": "src\\代码清单13-16：备份历史监控查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单14-15: 并行恢复配置",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 31,
+    "extracted_file": "src\\代码清单14-15_ 并行恢复配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-14: WAL归档压缩",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 63,
+    "extracted_file": "src\\代码清单14-14_ WAL归档压缩.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-13: PITR恢复性能优化",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 74,
+    "extracted_file": "src\\代码清单14-13_ PITR恢复性能优化.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-12: 模拟故障与恢复",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单14-12_ 模拟故障与恢复.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-11: 练习环境准备",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单14-11_ 练习环境准备.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-10: MySQL Flashback示例",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单14-10_ MySQL Flashback示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-9: 全实例灾难恢复",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单14-9_ 全实例灾难恢复.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-1: postgresql.conf WAL归档配置",
+    "lang": "sql",
+    "chapter_file": "chapter-014.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单14-1_ postgresql.conf WAL归档配置.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单14-8: 确认问题范围",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单14-8_ 确认问题范围.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-7: 误删表恢复操作",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 252,
+    "extracted_file": "src\\代码清单14-7_ 误删表恢复操作.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-6: 停止PostgreSQL",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 293,
+    "extracted_file": "src\\代码清单14-6_ 停止PostgreSQL.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-5: 创建恢复配置",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 310,
+    "extracted_file": "src\\代码清单14-5_ 创建恢复配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-4: 查看归档状态",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 394,
+    "extracted_file": "src\\代码清单14-4_ 查看归档状态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-3: 查看WAL段文件",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 404,
+    "extracted_file": "src\\代码清单14-3_ 查看WAL段文件.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-2: 手动触发检查点",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 416,
+    "extracted_file": "src\\代码清单14-2_ 手动触发检查点.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-16: postgresql.conf WAL归档配置",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 458,
+    "extracted_file": "src\\代码清单14-16_ postgresql.conf WAL归档配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: 生成自签名SSL证书",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 63,
+    "extracted_file": "src\\代码清单15-1_ 生成自签名SSL证书.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-2: postgresql.conf SSL配置",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单15-2_ postgresql.conf SSL配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-3: 重启PostgreSQL使SSL生效",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单15-3_ 重启PostgreSQL使SSL生效.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-4: 客户端SSL连接验证",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单15-4_ 客户端SSL连接验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-5: 从md5迁移到scram-sha-256",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 194,
+    "extracted_file": "src\\代码清单15-5_ 从md5迁移到scram-sha-256.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-6: reload配置使pg_hba.conf生效",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 210,
+    "extracted_file": "src\\代码清单15-6_ reload配置使pg_hba.conf生效.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-7: 生产环境pg_hba.conf配置",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 324,
+    "extracted_file": "src\\代码清单15-7_ 生产环境pg_hba.conf配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-8: 安全加固前检查",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 367,
+    "extracted_file": "src\\代码清单15-8_ 安全加固前检查.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-9: TechTrade SSL证书配置",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 384,
+    "extracted_file": "src\\代码清单15-9_ TechTrade SSL证书配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-10: TechTrade SSL参数配置",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 407,
+    "extracted_file": "src\\代码清单15-10_ TechTrade SSL参数配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-11: TechTrade pg_hba.conf加固",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 426,
+    "extracted_file": "src\\代码清单15-11_ TechTrade pg_hba.conf加固.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-12: 验证TechTrade安全配置",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 467,
+    "extracted_file": "src\\代码清单15-12_ 验证TechTrade安全配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-13: 安全加固回滚脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 491,
+    "extracted_file": "src\\代码清单15-13_ 安全加固回滚脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-1: 安装pgAudit扩展",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单16-1_ 安装pgAudit扩展.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-2: pgAudit预加载说明",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 69,
+    "extracted_file": "src\\代码清单16-2_ pgAudit预加载说明.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-3: 配置shared_preload_libraries",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单16-3_ 配置shared_preload_libraries.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-4: 重启PostgreSQL并创建pgAudit扩展",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单16-4_ 重启PostgreSQL并创建pgAudit扩展.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-5: 配置pgAudit审计参数",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 134,
+    "extracted_file": "src\\代码清单16-5_ 配置pgAudit审计参数.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-6: 验证pgAudit审计效果",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单16-6_ 验证pgAudit审计效果.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-7: 查看审计日志输出",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 164,
+    "extracted_file": "src\\代码清单16-7_ 查看审计日志输出.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-8: 配置对象级审计",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单16-8_ 配置对象级审计.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-9: 配置日志轮转参数",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 251,
+    "extracted_file": "src\\代码清单16-9_ 配置日志轮转参数.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-10: 审计日志存储容量估算",
+    "lang": "text",
+    "chapter_file": "chapter-016.md",
+    "line": 273,
+    "extracted_file": "src\\代码清单16-10_ 审计日志存储容量估算.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-11: 安装pgAudit并创建扩展",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 355,
+    "extracted_file": "src\\代码清单16-11_ 安装pgAudit并创建扩展.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-12: 配置TechTrade审计参数",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 374,
+    "extracted_file": "src\\代码清单16-12_ 配置TechTrade审计参数.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-13: 配置对象级审计",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 402,
+    "extracted_file": "src\\代码清单16-13_ 配置对象级审计.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-14: 验证审计效果",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 423,
+    "extracted_file": "src\\代码清单16-14_ 验证审计效果.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-15: 审计日志分析脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 440,
+    "extracted_file": "src\\代码清单16-15_ 审计日志分析脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-16: 回退pgAudit配置",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 479,
+    "extracted_file": "src\\代码清单16-16_ 回退pgAudit配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-1: DELETE不会释放空间",
+    "lang": "sql",
+    "chapter_file": "chapter-017.md",
+    "line": 35,
+    "extracted_file": "src\\代码清单17-1_ DELETE不会释放空间.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单17-2: 为大表调整autovacuum阈值",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单17-2_ 为大表调整autovacuum阈值.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-3: 手动VACUUM命令用法",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单17-3_ 手动VACUUM命令用法.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-4: VACUUM FULL及其替代方案",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 172,
+    "extracted_file": "src\\代码清单17-4_ VACUUM FULL及其替代方案.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-5: pg_repack在线重建表",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 187,
+    "extracted_file": "src\\代码清单17-5_ pg_repack在线重建表.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-6: 安装pgstattuple扩展并检测膨胀",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单17-6_ 安装pgstattuple扩展并检测膨胀.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-7: 查看autovacuum活动状态",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 284,
+    "extracted_file": "src\\代码清单17-7_ 查看autovacuum活动状态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-8: 综合解决方案",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 313,
+    "extracted_file": "src\\代码清单17-8_ 综合解决方案.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-1：配置.pgpass文件实现无密码连接",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单18-1：配置.pgpass文件实现无密码连接.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-2：生产级每日逻辑备份脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 132,
+    "extracted_file": "src\\代码清单18-2：生产级每日逻辑备份脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-3：5分钟健康检查脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单18-3：5分钟健康检查脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-4：每周维护脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 298,
+    "extracted_file": "src\\代码清单18-4：每周维护脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-5：TechTrade自动化crontab编排",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 349,
+    "extracted_file": "src\\代码清单18-5：TechTrade自动化crontab编排.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-6：Shell脚本错误处理模板",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 376,
+    "extracted_file": "src\\代码清单18-6：Shell脚本错误处理模板.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-7：创建自动化运维专用角色",
+    "lang": "sql",
+    "chapter_file": "chapter-018.md",
+    "line": 479,
+    "extracted_file": "src\\代码清单18-7：创建自动化运维专用角色.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单18-8：初始化脚本环境",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 510,
+    "extracted_file": "src\\代码清单18-8：初始化脚本环境.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-9：TechTrade完整crontab编排",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 534,
+    "extracted_file": "src\\代码清单18-9：TechTrade完整crontab编排.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-10：验证自动化体系运行正常",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 561,
+    "extracted_file": "src\\代码清单18-10：验证自动化体系运行正常.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单19-1: EXPLAIN基础用法",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单19-1_ EXPLAIN基础用法.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-2: JSON格式的EXPLAIN输出",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单19-2_ JSON格式的EXPLAIN输出.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-3: EXPLAIN ANALYZE对比预估与实际",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单19-3_ EXPLAIN ANALYZE对比预估与实际.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-4: 安全分析DML语句",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 218,
+    "extracted_file": "src\\代码清单19-4_ 安全分析DML语句.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-5: 查看缓冲区统计",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 236,
+    "extracted_file": "src\\代码清单19-5_ 查看缓冲区统计.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-6: 200行配置表的查询反例",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 318,
+    "extracted_file": "src\\代码清单19-6_ 200行配置表的查询反例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-7: 分析TechTrade商品搜索慢查询",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 337,
+    "extracted_file": "src\\代码清单19-7_ 分析TechTrade商品搜索慢查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-8: 添加索引并优化查询",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 380,
+    "extracted_file": "src\\代码清单19-8_ 添加索引并优化查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单19-9: 验证优化后的执行计划",
+    "lang": "sql",
+    "chapter_file": "chapter-019.md",
+    "line": 403,
+    "extracted_file": "src\\代码清单19-9_ 验证优化后的执行计划.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-1: 三种核心索引类型的创建示例",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单20-1_ 三种核心索引类型的创建示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: 部分索引——只索引活跃数据",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 111,
+    "extracted_file": "src\\代码清单20-2_ 部分索引——只索引活跃数据.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-3: 表达式索引——解决函数导致索引失效",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单20-3_ 表达式索引——解决函数导致索引失效.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-4: 覆盖索引——INCLUDE子句实现Index-Only Scan",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单20-4_ 覆盖索引——INCLUDE子句实现Index-Only Scan.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-5: 生产环境安全建索引",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 187,
+    "extracted_file": "src\\代码清单20-5_ 生产环境安全建索引.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-6: TechTrade商品搜索GIN索引方案",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 283,
+    "extracted_file": "src\\代码清单20-6_ TechTrade商品搜索GIN索引方案.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-7: TechTrade订单部分索引方案",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 310,
+    "extracted_file": "src\\代码清单20-7_ TechTrade订单部分索引方案.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单20-8: TechTrade商品列表覆盖索引方案",
+    "lang": "sql",
+    "chapter_file": "chapter-020.md",
+    "line": 347,
+    "extracted_file": "src\\代码清单20-8_ TechTrade商品列表覆盖索引方案.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-1: Nested Loop——有索引时小表驱动大表",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 36,
+    "extracted_file": "src\\代码清单21-1_ Nested Loop——有索引时小表驱动大表.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-2: Hash Join——大表对大表的等值连接",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单21-2_ Hash Join——大表对大表的等值连接.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-3: Merge Join——有序数据的拉链合并",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单21-3_ Merge Join——有序数据的拉链合并.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-4: IN子查询改写为JOIN",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单21-4_ IN子查询改写为JOIN.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-5: UNION ALL替代UNION避免去重排序",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 197,
+    "extracted_file": "src\\代码清单21-5_ UNION ALL替代UNION避免去重排序.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-6: CTE物化与inline对比",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 215,
+    "extracted_file": "src\\代码清单21-6_ CTE物化与inline对比.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-7: 分析TechTrade三表关联慢查询",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 315,
+    "extracted_file": "src\\代码清单21-7_ 分析TechTrade三表关联慢查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-8: 索引方案+SQL改写优化",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 348,
+    "extracted_file": "src\\代码清单21-8_ 索引方案+SQL改写优化.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单21-9: work_mem调优效果验证",
+    "lang": "sql",
+    "chapter_file": "chapter-021.md",
+    "line": 388,
+    "extracted_file": "src\\代码清单21-9_ work_mem调优效果验证.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-1: 查看orders表的统计信息",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单22-1_ 查看orders表的统计信息.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-2: 统计信息过期导致行数估计偏差",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 98,
+    "extracted_file": "src\\代码清单22-2_ 统计信息过期导致行数估计偏差.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-3: ANALYZE修复后的正确计划",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单22-3_ ANALYZE修复后的正确计划.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-4: ANALYZE的三种使用方式",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单22-4_ ANALYZE的三种使用方式.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-5: 创建扩展统计信息解决多列相关性",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 187,
+    "extracted_file": "src\\代码清单22-5_ 创建扩展统计信息解决多列相关性.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-6: 扩展统计信息前后的行数估算对比",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单22-6_ 扩展统计信息前后的行数估算对比.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-7: 查看和调整计划器成本常量",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 294,
+    "extracted_file": "src\\代码清单22-7_ 查看和调整计划器成本常量.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-8: 使用enable_*开关诊断计划器选择",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 314,
+    "extracted_file": "src\\代码清单22-8_ 使用enable__开关诊断计划器选择.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-9: 诊断TechTrade报表查询的性能问题",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 367,
+    "extracted_file": "src\\代码清单22-9_ 诊断TechTrade报表查询的性能问题.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-10: 确认orders表的统计信息状态",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 390,
+    "extracted_file": "src\\代码清单22-10_ 确认orders表的统计信息状态.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-11: 修复TechTrade的统计信息并创建扩展统计",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 407,
+    "extracted_file": "src\\代码清单22-11_ 修复TechTrade的统计信息并创建扩展统计.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-12: 验证修复效果",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 425,
+    "extracted_file": "src\\代码清单22-12_ 验证修复效果.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单22-13: 为大表设置更激进的autovacuum参数",
+    "lang": "sql",
+    "chapter_file": "chapter-022.md",
+    "line": 457,
+    "extracted_file": "src\\代码清单22-13_ 为大表设置更激进的autovacuum参数.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: 验证MVCC的读不阻塞写特性",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 74,
+    "extracted_file": "src\\代码清单23-1_ 验证MVCC的读不阻塞写特性.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-2: 查看当前锁等待情况",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单23-2_ 查看当前锁等待情况.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-3: 定位阻塞源头并查看详细信息",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 157,
+    "extracted_file": "src\\代码清单23-3_ 定位阻塞源头并查看详细信息.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-4: 模拟并分析死锁场景",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 184,
+    "extracted_file": "src\\代码清单23-4_ 模拟并分析死锁场景.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-5: 配置锁相关日志参数",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单23-5_ 配置锁相关日志参数.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-6: 同一条UPDATE在PG和MySQL上的锁差异",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 262,
+    "extracted_file": "src\\代码清单23-6_ 同一条UPDATE在PG和MySQL上的锁差异.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-7: 模拟TechTrade库存扣减的锁冲突场景",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 312,
+    "extracted_file": "src\\代码清单23-7_ 模拟TechTrade库存扣减的锁冲突场景.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-8: 构造TechTrade的死锁场景",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 345,
+    "extracted_file": "src\\代码清单23-8_ 构造TechTrade的死锁场景.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单23-9: 按固定顺序获取锁避免死锁",
+    "lang": "sql",
+    "chapter_file": "chapter-023.md",
+    "line": 373,
+    "extracted_file": "src\\代码清单23-9_ 按固定顺序获取锁避免死锁.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: 使用pg_stat_replication监控复制状态",
+    "lang": "sql",
+    "chapter_file": "chapter-024.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单24-1_ 使用pg_stat_replication监控复制状态.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单24-2: 错误做法：直接拷贝数据目录",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单24-2_ 错误做法：直接拷贝数据目录.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: 主节点 postgresql.conf 流复制配置",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单24-3_ 主节点 postgresql.conf 流复制配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-4: 主节点 pg_hba.conf 添加复制连接权限",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单24-4_ 主节点 pg_hba.conf 添加复制连接权限.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-5: 创建复制专用用户",
+    "lang": "sql",
+    "chapter_file": "chapter-024.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单24-5_ 创建复制专用用户.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单24-6: 使用 pg_basebackup 创建备节点",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 186,
+    "extracted_file": "src\\代码清单24-6_ 使用 pg_basebackup 创建备节点.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-7: 手动配置备节点（不使用 -R 参数时）",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 212,
+    "extracted_file": "src\\代码清单24-7_ 手动配置备节点（不使用 -R 参数时）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-8: 启动备节点并验证复制状态",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 228,
+    "extracted_file": "src\\代码清单24-8_ 启动备节点并验证复制状态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-9: 验证主备数据同步",
+    "lang": "sql",
+    "chapter_file": "chapter-024.md",
+    "line": 250,
+    "extracted_file": "src\\代码清单24-9_ 验证主备数据同步.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单24-10: 同步复制的错误配置示例",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 286,
+    "extracted_file": "src\\代码清单24-10_ 同步复制的错误配置示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-11: 配置不同复制模式",
+    "lang": "sql",
+    "chapter_file": "chapter-024.md",
+    "line": 321,
+    "extracted_file": "src\\代码清单24-11_ 配置不同复制模式.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单24-12: 备节点 primary_conninfo 配置 application_name",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 340,
+    "extracted_file": "src\\代码清单24-12_ 备节点 primary_conninfo 配置 application_name.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-13: TechTrade 流复制完整搭建脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 357,
+    "extracted_file": "src\\代码清单24-13_ TechTrade 流复制完整搭建脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-14: 创建和监控复制槽",
+    "lang": "sql",
+    "chapter_file": "chapter-024.md",
+    "line": 420,
+    "extracted_file": "src\\代码清单24-14_ 创建和监控复制槽.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单24-15: TechTrade 复制状态验证脚本",
+    "lang": "sql",
+    "chapter_file": "chapter-024.md",
+    "line": 445,
+    "extracted_file": "src\\代码清单24-15_ TechTrade 复制状态验证脚本.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单25-1: patronictl 集群状态查询命令",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单25-1_ patronictl 集群状态查询命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-2: etcd 三节点集群安装",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单25-2_ etcd 三节点集群安装.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-3: Patroni 配置文件",
+    "lang": "yaml",
+    "chapter_file": "chapter-025.md",
+    "line": 265,
+    "extracted_file": "src\\代码清单25-3_ Patroni 配置文件.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单25-4: 集群初始化命令",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 397,
+    "extracted_file": "src\\代码清单25-4_ 集群初始化命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-5: 故障切换验证",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 452,
+    "extracted_file": "src\\代码清单25-5_ 故障切换验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-6: TechTrade 生产环境准备",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 587,
+    "extracted_file": "src\\代码清单25-6_ TechTrade 生产环境准备.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-7: TechTrade HA 集群一键部署脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 645,
+    "extracted_file": "src\\代码清单25-7_ TechTrade HA 集群一键部署脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-8: TechTrade HA 集群验证",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 847,
+    "extracted_file": "src\\代码清单25-8_ TechTrade HA 集群验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-1: HAProxy 读写分离配置",
+    "lang": "haproxy",
+    "chapter_file": "chapter-026.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单26-1_ HAProxy 读写分离配置.cfg",
+    "source": null
+  },
+  {
+    "title": "代码清单26-2: HAProxy 安装与基本配置",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单26-2_ HAProxy 安装与基本配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-3: PgBouncer 配置",
+    "lang": "ini",
+    "chapter_file": "chapter-026.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单26-3_ PgBouncer 配置.ini",
+    "source": null
+  },
+  {
+    "title": "代码清单26-4: PgBouncer 安装与配置",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单26-4_ PgBouncer 安装与配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-5: 连接测试与负载均衡验证",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单26-5_ 连接测试与负载均衡验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-6: 环境准备",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 313,
+    "extracted_file": "src\\代码清单26-6_ 环境准备.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-7: 部署脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 352,
+    "extracted_file": "src\\代码清单26-7_ 部署脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-8: 验证测试",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 431,
+    "extracted_file": "src\\代码清单26-8_ 验证测试.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-1: Patroni 故障检测和切换日志",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 70,
+    "extracted_file": "src\\代码清单27-1_ Patroni 故障检测和切换日志.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-2: pg_rewind 恢复旧主节点",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 140,
+    "extracted_file": "src\\代码清单27-2_ pg_rewind 恢复旧主节点.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-3: Patroni 切换命令",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 176,
+    "extracted_file": "src\\代码清单27-3_ Patroni 切换命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-4: 集群状态验证命令",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单27-4_ 集群状态验证命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-5: 故障模拟命令",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 280,
+    "extracted_file": "src\\代码清单27-5_ 故障模拟命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-6: 恢复操作命令",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 313,
+    "extracted_file": "src\\代码清单27-6_ 恢复操作命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-7: 验证测试命令",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 343,
+    "extracted_file": "src\\代码清单27-7_ 验证测试命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-1: 创建 PUBLICATION",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 96,
+    "extracted_file": "src\\代码清单28-1_ 创建 PUBLICATION.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-2: 创建 SUBSCRIPTION",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单28-2_ 创建 SUBSCRIPTION.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-3: 冲突检测与处理",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 178,
+    "extracted_file": "src\\代码清单28-3_ 冲突检测与处理.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-4: 逻辑复制状态监控",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 215,
+    "extracted_file": "src\\代码清单28-4_ 逻辑复制状态监控.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-5: 环境准备",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 329,
+    "extracted_file": "src\\代码清单28-5_ 环境准备.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-6: 创建 PUBLICATION",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 356,
+    "extracted_file": "src\\代码清单28-6_ 创建 PUBLICATION.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-7: 创建订阅并验证",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 389,
+    "extracted_file": "src\\代码清单28-7_ 创建订阅并验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单29-1: 声明式分区示例",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单29-1_ 声明式分区示例.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-2: RANGE分区创建",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 107,
+    "extracted_file": "src\\代码清单29-2_ RANGE分区创建.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-3: LIST分区创建",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单29-3_ LIST分区创建.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-4: HASH分区创建",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单29-4_ HASH分区创建.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-5: 多级分区创建",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 219,
+    "extracted_file": "src\\代码清单29-5_ 多级分区创建.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-6: 分区维护操作",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 258,
+    "extracted_file": "src\\代码清单29-6_ 分区维护操作.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-7: 分区裁剪验证",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 291,
+    "extracted_file": "src\\代码清单29-7_ 分区裁剪验证.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-8: 分区索引创建",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 389,
+    "extracted_file": "src\\代码清单29-8_ 分区索引创建.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-9: 分区表主键约束",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 406,
+    "extracted_file": "src\\代码清单29-9_ 分区表主键约束.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-10: 检测业务系统样品分区表创建",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 468,
+    "extracted_file": "src\\代码清单29-10_ 检测业务系统样品分区表创建.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-11: 历史分区归档",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 511,
+    "extracted_file": "src\\代码清单29-11_ 历史分区归档.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单29-12: 分区性能验证",
+    "lang": "sql",
+    "chapter_file": "chapter-029.md",
+    "line": 531,
+    "extracted_file": "src\\代码清单29-12_ 分区性能验证.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-1: 扩展管理命令",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单30-1_ 扩展管理命令.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-2: pg_stat_statements 安装步骤",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单30-2_ pg_stat_statements 安装步骤.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-3: Top-N慢查询查询",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 197,
+    "extracted_file": "src\\代码清单30-3_ Top-N慢查询查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-4: 按平均执行时间排序",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 212,
+    "extracted_file": "src\\代码清单30-4_ 按平均执行时间排序.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-5: 重置统计信息",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单30-5_ 重置统计信息.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-6: pg_trgm 安装与索引创建",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 252,
+    "extracted_file": "src\\代码清单30-6_ pg_trgm 安装与索引创建.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-7: pg_trgm 相似度搜索",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 262,
+    "extracted_file": "src\\代码清单30-7_ pg_trgm 相似度搜索.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-8: pgcrypto 基本使用",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 297,
+    "extracted_file": "src\\代码清单30-8_ pgcrypto 基本使用.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-9: 安装扩展",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 438,
+    "extracted_file": "src\\代码清单30-9_ 安装扩展.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-10: 配置 pg_stat_statements",
+    "lang": "bash",
+    "chapter_file": "chapter-030.md",
+    "line": 459,
+    "extracted_file": "src\\代码清单30-10_ 配置 pg_stat_statements.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单30-11: 启用 pg_stat_statements",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 475,
+    "extracted_file": "src\\代码清单30-11_ 启用 pg_stat_statements.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-12: 创建 trigram 索引",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 487,
+    "extracted_file": "src\\代码清单30-12_ 创建 trigram 索引.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-13: 加密存储敏感数据",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 503,
+    "extracted_file": "src\\代码清单30-13_ 加密存储敏感数据.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单30-14: 验证扩展效果",
+    "lang": "sql",
+    "chapter_file": "chapter-030.md",
+    "line": 533,
+    "extracted_file": "src\\代码清单30-14_ 验证扩展效果.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单31-1: LIMS 监控架构数据流示意",
+    "lang": "text",
+    "chapter_file": "chapter-031.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单31-1_ LIMS 监控架构数据流示意.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单31-2: postgres_exporter下载与启动",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单31-2_ postgres_exporter下载与启动.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-3: prometheus.yml配置",
+    "lang": "yaml",
+    "chapter_file": "chapter-031.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单31-3_ prometheus.yml配置.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单31-4: 启动Prometheus容器",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单31-4_ 启动Prometheus容器.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-5: 启动Grafana容器",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单31-5_ 启动Grafana容器.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-6: Prometheus告警规则postgresql-alerts.yml",
+    "lang": "yaml",
+    "chapter_file": "chapter-031.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单31-6_ Prometheus告警规则postgresql-alerts.yml.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单31-7: 创建告警规则并重启Prometheus",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单31-7_ 创建告警规则并重启Prometheus.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-8: 查询pg_stat_statements统计信息分布",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 334,
+    "extracted_file": "src\\代码清单31-8_ 查询pg_stat_statements统计信息分布.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-9: 阈值设置反面案例",
+    "lang": "text",
+    "chapter_file": "chapter-031.md",
+    "line": 362,
+    "extracted_file": "src\\代码清单31-9_ 阈值设置反面案例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单31-10: 查看当前连接数使用率",
+    "lang": "sql",
+    "chapter_file": "chapter-031.md",
+    "line": 370,
+    "extracted_file": "src\\代码清单31-10_ 查看当前连接数使用率.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单31-11: 创建监控专用用户并授权",
+    "lang": "sql",
+    "chapter_file": "chapter-031.md",
+    "line": 410,
+    "extracted_file": "src\\代码清单31-11_ 创建监控专用用户并授权.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单31-12: docker-compose-monitoring.yml完整配置",
+    "lang": "yaml",
+    "chapter_file": "chapter-031.md",
+    "line": 427,
+    "extracted_file": "src\\代码清单31-12_ docker-compose-monitoring.yml完整配置.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单31-13: 启动检测业务系统监控栈",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 500,
+    "extracted_file": "src\\代码清单31-13_ 启动检测业务系统监控栈.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-14: 验证postgres_exporter指标采集",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 518,
+    "extracted_file": "src\\代码清单31-14_ 验证postgres_exporter指标采集.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-15: 配置Grafana数据源",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 528,
+    "extracted_file": "src\\代码清单31-15_ 配置Grafana数据源.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-16: 配置Grafana仪表盘",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 551,
+    "extracted_file": "src\\代码清单31-16_ 配置Grafana仪表盘.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-17: 检测业务系统监控体系验证脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 567,
+    "extracted_file": "src\\代码清单31-17_ 检测业务系统监控体系验证脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单31-18: 执行验证脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 620,
+    "extracted_file": "src\\代码清单31-18_ 执行验证脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单32-1: 查看活动连接和查询状态",
+    "lang": "bash",
+    "chapter_file": "chapter-032.md",
+    "line": 57,
+    "extracted_file": "src\\代码清单32-1_ 查看活动连接和查询状态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单32-2: 查看当前连接数",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 130,
+    "extracted_file": "src\\代码清单32-2_ 查看当前连接数.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-3: 终止空闲连接",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单32-3_ 终止空闲连接.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-4: MySQL查看连接",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 185,
+    "extracted_file": "src\\代码清单32-4_ MySQL查看连接.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-5: 查看当前长查询",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 208,
+    "extracted_file": "src\\代码清单32-5_ 查看当前长查询.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-6: 对比执行计划",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 251,
+    "extracted_file": "src\\代码清单32-6_ 对比执行计划.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-7: 诊断性能问题原因",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单32-7_ 诊断性能问题原因.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-8: 查看复制状态",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 285,
+    "extracted_file": "src\\代码清单32-8_ 查看复制状态.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-9: 紧急修复复制",
+    "lang": "bash",
+    "chapter_file": "chapter-032.md",
+    "line": 342,
+    "extracted_file": "src\\代码清单32-9_ 紧急修复复制.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单32-10: MySQL查看复制状态",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 355,
+    "extracted_file": "src\\代码清单32-10_ MySQL查看复制状态.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-11: 查看锁等待情况",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 369,
+    "extracted_file": "src\\代码清单32-11_ 查看锁等待情况.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-12: 查看表级锁冲突",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 402,
+    "extracted_file": "src\\代码清单32-12_ 查看表级锁冲突.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-13: 处理死锁",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 419,
+    "extracted_file": "src\\代码清单32-13_ 处理死锁.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-14: 设置锁等待超时",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 436,
+    "extracted_file": "src\\代码清单32-14_ 设置锁等待超时.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-15: 查看磁盘空间",
+    "lang": "bash",
+    "chapter_file": "chapter-032.md",
+    "line": 455,
+    "extracted_file": "src\\代码清单32-15_ 查看磁盘空间.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单32-16: 查看各表大小",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 466,
+    "extracted_file": "src\\代码清单32-16_ 查看各表大小.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-17: 紧急处理WAL",
+    "lang": "bash",
+    "chapter_file": "chapter-032.md",
+    "line": 483,
+    "extracted_file": "src\\代码清单32-17_ 紧急处理WAL.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单32-18: 预防磁盘空间问题",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 496,
+    "extracted_file": "src\\代码清单32-18_ 预防磁盘空间问题.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-19: 模拟连接爆满",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 587,
+    "extracted_file": "src\\代码清单32-19_ 模拟连接爆满.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-20: 执行四步法排查",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 601,
+    "extracted_file": "src\\代码清单32-20_ 执行四步法排查.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-21: 验证假设",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 638,
+    "extracted_file": "src\\代码清单32-21_ 验证假设.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-22: 修复实施",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 667,
+    "extracted_file": "src\\代码清单32-22_ 修复实施.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-24: 终止idle in transaction连接",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 700,
+    "extracted_file": "src\\代码清单32-24_ 终止idle in transaction连接.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单32-25: 增加wal_keep_size",
+    "lang": "sql",
+    "chapter_file": "chapter-032.md",
+    "line": 721,
+    "extracted_file": "src\\代码清单32-25_ 增加wal_keep_size.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单33-1: 盘点 lab_mgmt 核心业务表的体积与行数",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单33-1_ 盘点 lab_mgmt 核心业务表的体积与行数.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-2: 用统计视图定位写入热点与读写比例",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 74,
+    "extracted_file": "src\\代码清单33-2_ 用统计视图定位写入热点与读写比例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-3: 合同实体 ContractEntity",
+    "lang": "java",
+    "chapter_file": "chapter-033.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单33-3_ 合同实体 ContractEntity.java",
+    "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/entity/ContractEntity.java"
+  },
+  {
+    "title": "代码清单33-4: 样品实体 SampleEntity（含 ext JSONB 扩展字段）",
+    "lang": "java",
+    "chapter_file": "chapter-033.md",
+    "line": 230,
+    "extracted_file": "src\\代码清单33-4_ 样品实体 SampleEntity（含 ext JSONB 扩展字段）.java",
+    "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/entity/SampleEntity.java"
+  },
+  {
+    "title": "代码清单33-5: 检测对象-参数连接表 InspectionObjectParameterEntity",
+    "lang": "java",
+    "chapter_file": "chapter-033.md",
+    "line": 270,
+    "extracted_file": "src\\代码清单33-5_ 检测对象-参数连接表 InspectionObjectParameterEntity.java",
+    "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/entity/InspectionObjectParameterEntity.java"
+  },
+  {
+    "title": "代码清单33-6: lab_mgmt 核心表概念 DDL（PG 侧落地草案）",
+    "lang": "sql",
+    "chapter_file": "chapter-033.md",
+    "line": 304,
+    "extracted_file": "src\\代码清单33-6_ lab_mgmt 核心表概念 DDL（PG 侧落地草案）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单33-7: 创建 lab_mgmt 案例库并确认版本",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 463,
+    "extracted_file": "src\\代码清单33-7_ 创建 lab_mgmt 案例库并确认版本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-8: 练习建表后的自检验证查询",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 475,
+    "extracted_file": "src\\代码清单33-8_ 练习建表后的自检验证查询.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-9: 记录架构设计文档的容量基线",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 501,
+    "extracted_file": "src\\代码清单33-9_ 记录架构设计文档的容量基线.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-1: lab_mgmt 扩展字段实测形态",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 42,
+    "extracted_file": "src\\代码清单34-1_ lab_mgmt 扩展字段实测形态.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-2: SampleService.updateExt 的整体替换与契约校验",
+    "lang": "java",
+    "chapter_file": "chapter-034.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单34-2_ SampleService.updateExt 的整体替换与契约校验.java",
+    "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/service/SampleService.java"
+  },
+  {
+    "title": "代码清单34-3: samples 扩展字段 GIN 索引与 jsonb 查询（教学草案，PG 18.4）",
+    "lang": "sql",
+    "chapter_file": "chapter-034.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单34-3_ samples 扩展字段 GIN 索引与 jsonb 查询（教学草案，PG 18.4）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单34-4: samples 月分区落地草案（uuid 主键 + 时间分区的复合主键解法）",
+    "lang": "sql",
+    "chapter_file": "chapter-034.md",
+    "line": 101,
+    "extracted_file": "src\\代码清单34-4_ samples 月分区落地草案（uuid 主键 + 时间分区的复合主键解法）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单34-5: ParamInterfaceEntity 参数界面元数据（ext 键域的治理对照）",
+    "lang": "java",
+    "chapter_file": "chapter-034.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单34-5_ ParamInterfaceEntity 参数界面元数据（ext 键域的治理对照）.java",
+    "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/entity/ParamInterfaceEntity.java"
+  },
+  {
+    "title": "代码清单34-6: flow_history 追加写入与膨胀观察",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 193,
+    "extracted_file": "src\\代码清单34-6_ flow_history 追加写入与膨胀观察.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-7: 练习：建分区表并插入跨月样品",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 264,
+    "extracted_file": "src\\代码清单34-7_ 练习：建分区表并插入跨月样品.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-8: 练习：GIN 索引前后 EXPLAIN 对比（计划示意）",
+    "lang": "sql",
+    "chapter_file": "chapter-034.md",
+    "line": 298,
+    "extracted_file": "src\\代码清单34-8_ 练习：GIN 索引前后 EXPLAIN 对比（计划示意）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单34-9: 练习自检：分区裁剪与索引清单",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 317,
+    "extracted_file": "src\\代码清单34-9_ 练习自检：分区裁剪与索引清单.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-1: flow_status 八值概览实测",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 32,
+    "extracted_file": "src\\代码清单35-1_ flow_status 八值概览实测.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-2: READ COMMITTED 下的读-判-写竞争复现（教学示意，非仓内迁移）",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 101,
+    "extracted_file": "src\\代码清单35-2_ READ COMMITTED 下的读-判-写竞争复现（教学示意，非仓内迁移）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-3: SELECT FOR UPDATE 悲观锁守卫（草案）",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 140,
+    "extracted_file": "src\\代码清单35-3_ SELECT FOR UPDATE 悲观锁守卫（草案）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单35-4: SKIP LOCKED 任务防重复领取（草案）",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单35-4_ SKIP LOCKED 任务防重复领取（草案）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单35-5: 条件更新乐观锁与同事务原子性（草案）",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 199,
+    "extracted_file": "src\\代码清单35-5_ 条件更新乐观锁与同事务原子性（草案）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单35-6: transitionTo：状态、历史、操作人同事务一次保存（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单35-6_ transitionTo：状态、历史、操作人同事务一次保存（仓内源码摘录）.java",
+    "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/service/SampleReceiptService.java"
+  },
+  {
+    "title": "代码清单35-7: 练习准备——建独立演示表 flow_demo",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 315,
+    "extracted_file": "src\\代码清单35-7_ 练习准备——建独立演示表 flow_demo.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-8: 双会话裸 UPDATE 复现 lost update",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 337,
+    "extracted_file": "src\\代码清单35-8_ 双会话裸 UPDATE 复现 lost update.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-9: 两种修复各自验证一遍",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 363,
+    "extracted_file": "src\\代码清单35-9_ 两种修复各自验证一遍.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单35-10: pg_locks 观察行锁",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 397,
+    "extracted_file": "src\\代码清单35-10_ pg_locks 观察行锁.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-1: lab_mgmt 读路径画像：慢查询 Top 5 与连接现状",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 15,
+    "extracted_file": "src\\代码清单36-1_ lab_mgmt 读路径画像：慢查询 Top 5 与连接现状.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-2: 交付阈值核对：复制延迟与连接占用率",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单36-2_ 交付阈值核对：复制延迟与连接占用率.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-3: 读写分离路由配置示意（教学草案，非仓内配置）",
+    "lang": "ini",
+    "chapter_file": "chapter-036.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单36-3_ 读写分离路由配置示意（教学草案，非仓内配置）.ini",
+    "source": null
+  },
+  {
+    "title": "代码清单36-4: 监控大盘三栏 SQL（教学草案，对应第 31 章 Grafana 面板）",
+    "lang": "sql",
+    "chapter_file": "chapter-036.md",
+    "line": 157,
+    "extracted_file": "src\\代码清单36-4_ 监控大盘三栏 SQL（教学草案，对应第 31 章 Grafana 面板）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单36-5: SummaryService 聚合报表：列定义与汇总主流程（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单36-5_ SummaryService 聚合报表：列定义与汇总主流程（仓内源码摘录）.java",
+    "source": "code/lab-management-system-springboot/src/main/java/io/xr/lab/platform/service/SummaryService.java"
+  },
+  {
+    "title": "代码清单36-6: pgbench 自定义脚本：样品登记脉冲（读写比约 1:8，教学示意）",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单36-6_ pgbench 自定义脚本：样品登记脉冲（读写比约 1_8，教学示意）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-7: 验收准备：lab_mgmt 复制为独立压测库 lab_mgmt_load",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 333,
+    "extracted_file": "src\\代码清单36-7_ 验收准备：lab_mgmt 复制为独立压测库 lab_mgmt_load.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-8: 脉冲压测执行与表36-1 阈值达标判定",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 376,
+    "extracted_file": "src\\代码清单36-8_ 脉冲压测执行与表36-1 阈值达标判定.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-9: 大盘验收三栏抓取与聚合查询 EXPLAIN 验证（示意，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-036.md",
+    "line": 399,
+    "extracted_file": "src\\代码清单36-9_ 大盘验收三栏抓取与聚合查询 EXPLAIN 验证（示意，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单36-10: 读写分离路由验证与交付基线归档",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 440,
+    "extracted_file": "src\\代码清单36-10_ 读写分离路由验证与交付基线归档.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单37-1: SysRoleRepository：租户维度过滤与跨租户事故注释（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单37-1_ SysRoleRepository：租户维度过滤与跨租户事故注释（仓内源码摘录）.java",
+    "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/repository/SysRoleRepository.java"
+  },
+  {
+    "title": "代码清单37-2: Patroni 双中心集群拓扑（教学草案，非仓内配置）",
+    "lang": "yaml",
+    "chapter_file": "chapter-037.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单37-2_ Patroni 双中心集群拓扑（教学草案，非仓内配置）.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单37-3: 数据分级同步提交参数（教学草案，非仓内配置）",
+    "lang": "ini",
+    "chapter_file": "chapter-037.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单37-3_ 数据分级同步提交参数（教学草案，非仓内配置）.ini",
+    "source": null
+  },
+  {
+    "title": "代码清单37-4: 令牌数据异步分发发布（教学草案，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-037.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单37-4_ 令牌数据异步分发发布（教学草案，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单37-5: 复制延迟与 RPO 核对（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-037.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单37-5_ 复制延迟与 RPO 核对（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单37-6: 身份平台表族盘点与容灾分级清单（示意，非仓内迁移）",
+    "lang": "bash",
+    "chapter_file": "chapter-037.md",
+    "line": 231,
+    "extracted_file": "src\\代码清单37-6_ 身份平台表族盘点与容灾分级清单（示意，非仓内迁移）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单37-7: 双写一致性与租户边界对账（示意，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-037.md",
+    "line": 250,
+    "extracted_file": "src\\代码清单37-7_ 双写一致性与租户边界对账（示意，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单37-8: 切换演练与 RPO/RTO 实测归档（示意，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-037.md",
+    "line": 278,
+    "extracted_file": "src\\代码清单37-8_ 切换演练与 RPO_RTO 实测归档（示意，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-1: AuthController：口令校验与失败锁定（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 32,
+    "extracted_file": "src\\代码清单38-1_ AuthController：口令校验与失败锁定（仓内源码摘录）.java",
+    "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/controller/AuthController.java"
+  },
+  {
+    "title": "代码清单38-2: 口令列存储形态盘点（教学演练，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单38-2_ 口令列存储形态盘点（教学演练，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-3: pgAudit 全量审计配置（教学草案，非仓内配置）",
+    "lang": "ini",
+    "chapter_file": "chapter-038.md",
+    "line": 104,
+    "extracted_file": "src\\代码清单38-3_ pgAudit 全量审计配置（教学草案，非仓内配置）.ini",
+    "source": null
+  },
+  {
+    "title": "代码清单38-4: pgAudit 审计效果实测（教学演练，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单38-4_ pgAudit 审计效果实测（教学演练，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-5: AuditTimestampInterceptor：应用层审计时间戳兜底（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 132,
+    "extracted_file": "src\\代码清单38-5_ AuditTimestampInterceptor：应用层审计时间戳兜底（仓内源码摘录）.java",
+    "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/config/AuditTimestampInterceptor.java"
+  },
+  {
+    "title": "代码清单38-6: 基础备份与 WAL 归档（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单38-6_ 基础备份与 WAL 归档（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-7: 账号锁定演练与解锁（教学演练，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-038.md",
+    "line": 244,
+    "extracted_file": "src\\代码清单38-7_ 账号锁定演练与解锁（教学演练，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单38-8: 双层审计对账（教学演练，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 264,
+    "extracted_file": "src\\代码清单38-8_ 双层审计对账（教学演练，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-9: 备份恢复演练（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 279,
+    "extracted_file": "src\\代码清单38-9_ 备份恢复演练（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单39-1: OauthController：一次性消费与刷新轮换核心（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-039.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单39-1_ OauthController：一次性消费与刷新轮换核心（仓内源码摘录）.java",
+    "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/controller/OauthController.java"
+  },
+  {
+    "title": "代码清单39-2: oauth_code 唯一约束兜底（教学草案，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-039.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单39-2_ oauth_code 唯一约束兜底（教学草案，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单39-3: 敏感租户轮换写路径升同步（教学草案，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-039.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单39-3_ 敏感租户轮换写路径升同步（教学草案，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单39-4: 双活拓扑与仲裁节点（教学草案，非仓内配置）",
+    "lang": "yaml",
+    "chapter_file": "chapter-039.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单39-4_ 双活拓扑与仲裁节点（教学草案，非仓内配置）.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单39-5: 复制延迟与双花窗口实测（教学演练，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-039.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单39-5_ 复制延迟与双花窗口实测（教学演练，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单39-6: 一次性消费演练（教学演练，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-039.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单39-6_ 一次性消费演练（教学演练，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单39-7: 轮换双花对账（教学演练，非仓内脚本）",
+    "lang": "sql",
+    "chapter_file": "chapter-039.md",
+    "line": 215,
+    "extracted_file": "src\\代码清单39-7_ 轮换双花对账（教学演练，非仓内脚本）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单39-8: 过期令牌清理任务（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-039.md",
+    "line": 239,
+    "extracted_file": "src\\代码清单39-8_ 过期令牌清理任务（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-1: MeController：me/menus四表联查装配（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 15,
+    "extracted_file": "src\\代码清单40-1_ MeController：me_menus四表联查装配（仓内源码摘录）.java",
+    "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/controller/MeController.java"
+  },
+  {
+    "title": "代码清单40-2: me/menus 压测造数（教学草案，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-040.md",
+    "line": 90,
+    "extracted_file": "src\\代码清单40-2_ me_menus 压测造数（教学草案，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单40-3: 四表联查 SQL 基线（教学演练，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单40-3_ 四表联查 SQL 基线（教学演练，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-4: pgbench 压测执行（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 152,
+    "extracted_file": "src\\代码清单40-4_ pgbench 压测执行（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-5: 主库故障注入与自动恢复计时（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 165,
+    "extracted_file": "src\\代码清单40-5_ 主库故障注入与自动恢复计时（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-6: 压测后健康对账（教学演练，非仓内迁移）",
+    "lang": "sql",
+    "chapter_file": "chapter-040.md",
+    "line": 212,
+    "extracted_file": "src\\代码清单40-6_ 压测后健康对账（教学演练，非仓内迁移）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单40-7: 故障演练计时归档（教学演练，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 226,
+    "extracted_file": "src\\代码清单40-7_ 故障演练计时归档（教学演练，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-8: 优化后复跑验证（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 238,
+    "extracted_file": "src\\代码清单40-8_ 优化后复跑验证（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单41-1: AdminClientsController：应用启停入口（仓内源码摘录）",
+    "lang": "java",
+    "chapter_file": "chapter-041.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单41-1_ AdminClientsController：应用启停入口（仓内源码摘录）.java",
+    "source": "code/saas-identity-platform-springboot/src/main/java/saas/identity/platform/controller/AdminClientsController.java"
+  },
+  {
+    "title": "代码清单41-2: daily_check.sh 日常巡检脚本（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-041.md",
+    "line": 76,
+    "extracted_file": "src\\代码清单41-2_ daily_check.sh 日常巡检脚本（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单41-3: 租户变更 SOP 伴随 SQL（教学补强，非仓内，可 DROP/可重建）",
+    "lang": "sql",
+    "chapter_file": "chapter-041.md",
+    "line": 120,
+    "extracted_file": "src\\代码清单41-3_ 租户变更 SOP 伴随 SQL（教学补强，非仓内，可 DROP_可重建）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单41-4: 应用变更 SOP 伴随 SQL（教学补强，非仓内，可 DROP/可重建）",
+    "lang": "sql",
+    "chapter_file": "chapter-041.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单41-4_ 应用变更 SOP 伴随 SQL（教学补强，非仓内，可 DROP_可重建）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单41-5: 巡检接入 cron（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-041.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单41-5_ 巡检接入 cron（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单41-6: 变更登记闭环演练（教学补强，非仓内，可 DROP/可重建）",
+    "lang": "sql",
+    "chapter_file": "chapter-041.md",
+    "line": 219,
+    "extracted_file": "src\\代码清单41-6_ 变更登记闭环演练（教学补强，非仓内，可 DROP_可重建）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单41-7: 手册 v1 验收（教学草案，非仓内脚本）",
+    "lang": "bash",
+    "chapter_file": "chapter-041.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单41-7_ 手册 v1 验收（教学草案，非仓内脚本）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单42-2: DBA 能力模型数据档（教学交付计划，非仓内文件）",
+    "lang": "yaml",
+    "chapter_file": "chapter-042.md",
+    "line": 37,
+    "extracted_file": "src\\代码清单42-2_ DBA 能力模型数据档（教学交付计划，非仓内文件）.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单42-3: 全书能力自测脚本（教学补强，非仓内，可 DROP/可重建）",
+    "lang": "sql",
+    "chapter_file": "chapter-042.md",
+    "line": 87,
+    "extracted_file": "src\\代码清单42-3_ 全书能力自测脚本（教学补强，非仓内，可 DROP_可重建）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单42-5: 能力提升计划表与首轮自评（教学交付计划，非仓内）",
+    "lang": "sql",
+    "chapter_file": "chapter-042.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单42-5_ 能力提升计划表与首轮自评（教学交付计划，非仓内）.sql",
+    "source": null
+  },
+  {
+    "title": "代码清单42-6: 季度复盘查询与条件升级（教学交付计划，非仓内）",
+    "lang": "sql",
+    "chapter_file": "chapter-042.md",
+    "line": 167,
+    "extracted_file": "src\\代码清单42-6_ 季度复盘查询与条件升级（教学交付计划，非仓内）.sql",
+    "source": null
+  }
+]

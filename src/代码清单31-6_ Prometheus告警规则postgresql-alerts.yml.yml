@@ -1,0 +1,39 @@
+# rules/postgresql-alerts.yml
+groups:
+  - name: postgresql
+    rules:
+      - alert: PostgreSQLDown
+        expr: pg_up == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "PostgreSQL 实例不可用"
+          description: "PostgreSQL 实例 {{ $labels.instance }} 已停止运行超过1分钟"
+
+      - alert: PostgreSQLHighConnection
+        expr: pg_stat_database_numbackends{instance="pg-primary"} > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "PostgreSQL 连接数过高"
+          description: "连接数 {{ $value }} 超过80，当前最大连接数 {{ $labels.max_connections }}"
+
+      - alert: PostgreSQLReplicationLag
+        expr: pg_replication_lag > 30
+        for: 3m
+        labels:
+          severity: warning
+        annotations:
+          summary: "PostgreSQL 复制延迟"
+          description: "备节点复制延迟超过30秒，当前延迟 {{ $value }}s"
+
+      - alert: PostgreSQLCacheHitRatio
+        expr: pg_stat_database_blks_hit{instance="pg-primary"} / (pg_stat_database_blks_hit + pg_stat_database_blks_read) < 0.95
+        for: 10m
+        labels:
+          severity: info
+        annotations:
+          summary: "PostgreSQL 缓存命中率低"
+          description: "缓存命中率 {{ $value | humanizePercentage }}，低于95%阈值"

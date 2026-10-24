@@ -1,0 +1,1 @@
+ls -la /var/lib/postgresql/18/main/pg_wal/

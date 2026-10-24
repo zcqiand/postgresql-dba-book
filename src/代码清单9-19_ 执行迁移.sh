@@ -1,0 +1,1 @@
+pgloader -v techtrade_mysql.conf

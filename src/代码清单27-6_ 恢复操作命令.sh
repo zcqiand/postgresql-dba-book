@@ -1,0 +1,21 @@
+# TechTrade 主库故障恢复操作
+# 注意：pg_rewind需要源库开启wal_log_hints或full_page_writes
+
+# 1. 恢复网络连接
+iptables -F
+echo "网络已恢复" >> /tmp/failover_test.log
+
+# 2-5. 执行 pg_rewind 恢复旧主节点（步骤同代码清单27-2）
+pg_ctl -D /var/lib/pgsql/18/data stop -mf
+pg_rewind -D /var/lib/pgsql/18/data \
+  --source-server="host=pg-standby port=5432 dbname=postgres user=postgres"
+cat > /var/lib/pgsql/18/data/postgresql.auto.conf << 'EOF'
+primary_conninfo = 'host=pg-standby port=5432 user=postgres application_name=pg-primary'
+recovery_target_timeline = 'latest'
+EOF
+touch /var/lib/pgsql/18/data/recovery.signal
+pg_ctl -D /var/lib/pgsql/18/data start
+
+# 6. 更新 Patroni 集群成员状态
+patronictl reload techtrade-cluster --member=pg-primary
+echo "Patroni 配置已重新加载" >> /tmp/failover_test.log

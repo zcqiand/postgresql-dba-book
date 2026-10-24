@@ -1,0 +1,1 @@
+psql -c "SELECT checkpoints_timed, checkpoints_req, buffers_checkpoint * 8 / 1024 AS mb_checkpoint_write FROM pg_stat_bgwriter;"

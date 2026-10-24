@@ -1,0 +1,19 @@
+# 教学交付计划：本书提出的能力模型，可修订后纳入个人成长档案
+model: dba-competency
+version: "1.0"
+scale:
+  Lv1: 会做单点（单个场景照敲能过）
+  Lv2: 能扛系统（指标与预案扛住真实负载）
+  Lv3: 能定流程（经验固化为 SOP 与巡检）
+  Lv4: 能定架构（跨系统选型与权衡记录）
+  Lv5: 能传方法（培养人并升级团队）
+dimensions:
+  - {name: 架构设计,     book_level: 1, from: ch33}
+  - {name: 高并发,       book_level: 1, from: ch34}
+  - {name: 事务一致性,   book_level: 1, from: ch35}
+  - {name: 交付部署,     book_level: 2, from: ch36}
+  - {name: 容灾架构,     book_level: 1, from: ch37}
+  - {name: 数据安全,     book_level: 2, from: ch38}
+  - {name: 数据一致性,   book_level: 2, from: ch39}
+  - {name: 压测演练,     book_level: 2, from: ch40}
+  - {name: 运维自动化,   book_level: 3, from: ch41}

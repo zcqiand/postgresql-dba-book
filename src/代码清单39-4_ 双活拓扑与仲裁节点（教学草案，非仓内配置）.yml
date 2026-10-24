@@ -1,0 +1,10 @@
+# 教学草案：非仓内配置。在 37-2 同城双中心之上升级：DC2 承接登录读与就近认证，
+# 写路径仍单中心签发（39-3 分级），DCS 扩为三地 2+2+1
+etcd3:
+  # 仲裁站点（第三地）只放一个 etcd 成员，不部署 PG 实例：
+  # 只参与选主投票、不存业务数据，任一中心整体失联时多数派仍在
+  hosts: dc1-etcd1:2379,dc1-etcd2:2379,dc2-etcd1:2379,dc2-etcd2:2379,arb-etcd1:2379
+postgresql:
+  parameters:
+    # DC2 升格为同步候选，列表顺序即优先级：dc1_sync 优先确认，掉线时 dc2_sync 自动顶上
+    synchronous_standby_names: 'FIRST 1 (dc1_sync, dc2_sync)'
