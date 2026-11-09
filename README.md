@@ -21,7 +21,7 @@
 | 仓库名 | 说明 |
 | :--- | :--- |
 | [lab-management-system-springboot](https://github.com/zcqiand/lab-management-system-springboot) @ v0.1.47-20260926 | 基于 Java 21 / Spring Boot 3.4.1 / PostgreSQL 18 的检测业务系统，是卷四数据库实战项目（数据模型、分区、报告链路一致性与高可用压测）的业务载体 |
-| [saas-identity-platform-springboot](https://github.com/zcqiand/saas-identity-platform-springboot) @ v0.2.34-20260926 | 基于 Java 21 / Spring Boot 3.4.0 / PostgreSQL 18 的多租户身份平台，是卷五高可用架构实战项目（容灾分级、令牌复制与故障演练）的业务载体 |
+| [saas-identity-platform-springboot](https://github.com/zcqiand/saas-identity-platform-springboot) @ v0.2.34-20260926 | 基于 Java 21 / Spring Boot 3.4.0 / PostgreSQL 18 的SaaS 多租户多应用身份平台，是卷五高可用架构实战项目（容灾分级、令牌复制与故障演练）的业务载体 |
 
 > 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
 
