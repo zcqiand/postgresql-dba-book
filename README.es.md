@@ -47,6 +47,6 @@ psql -h localhost -U postgres -f "src/代码清单1-4_ 创建techtrade库与基�
 
 ```
 src/
-├── 代码清单1-* … 代码清单42-*   # Capítulos 1-42, 480 archivos de listado en total (nomenclatura 「代码清单N-M_ 描述.扩展名」, es decir, ListingN-M_description.ext)
+├── 代码清单1-* … 代码清单42-*   # Capítulos 1-42, 476 archivos de listado en total (nomenclatura 「代码清单N-M_ 描述.扩展名」, es decir, ListingN-M_description.ext)
 └── extracted_code_manifest.json   # Índice de todos los listados (title/lang/chapter_file/line/extracted_file/source)
 ```

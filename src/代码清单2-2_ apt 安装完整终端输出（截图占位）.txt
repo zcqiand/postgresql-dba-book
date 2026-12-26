@@ -1,2 +1,0 @@
-[占位符：图 2-2 apt安装PostgreSQL 18的完整终端输出截图占位]
-[需在最终交稿前补真实终端截图，截取范围：从 sudo apt update 开始到 SELECT version() 输出结束]
