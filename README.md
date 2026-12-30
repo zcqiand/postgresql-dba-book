@@ -1,5 +1,15 @@
 # PostgreSQL DBA in Practice: A Transition Guide from Developer to Database Expert - Code Listings
 
+## 📖 Buy the Book · 购买本书
+
+This repository is the companion code for the book. All editions & purchase links: **[https://author.xiangru.uk/books/postgresql](https://author.xiangru.uk/books/postgresql)**
+
+- Kindle (English): https://www.amazon.com/dp/B0HVXFMQPM
+- Kindle (日本語): https://www.amazon.co.jp/dp/B0HVXCFCN4
+- Kindle（繁體中文）: https://www.amazon.com/dp/B0H4WP4QK5
+- Paperback (English): https://www.amazon.com/dp/B0HV81M6H2
+- Paperback (日本語): https://www.amazon.co.jp/dp/B0HV8N25SY
+
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
 ## About This Book
